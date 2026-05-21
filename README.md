@@ -1,0 +1,2 @@
+# factorybot_fixer
+factorybotをcreate, buildとbuild_stubbedをうまく使い分けるためのスキル
